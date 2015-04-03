@@ -9,7 +9,7 @@ Work in progress: One page per feature.
  - `cp`: [cycle privacy of `defn`s and `def`s](cljr-cycle-privacy)
  - `dk`: [destructure keys](cljr-destructure-keys)
  - `el`: [expand let](cljr-expand-let)
- - `il`: introduce let
+ - `il`: [introduce let](cljr-introduce-let)
  - `mf`: move one or more forms to another namespace, `:refer` any functions
  - `ml`: move to let
  - `pc`: run project cleaner functions on the whole project
