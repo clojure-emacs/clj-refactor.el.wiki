@@ -22,4 +22,4 @@ With the cursor in front of `(find-body abc)`, I do `cljr-introduce-let`:
 ```
 
 Now I have two cursors where the `X`es are. Just type out the name,
-and press enter.
+and press enter. Now, this is probably not where you wanted the `let` to be. Next step is [`el` Expand let](cljr-expand-let).
