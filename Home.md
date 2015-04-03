@@ -11,7 +11,7 @@ Work in progress: One page per feature.
  - `el`: [expand let](cljr-expand-let)
  - `il`: [introduce let](cljr-introduce-let)
  - `mf`: move one or more forms to another namespace, `:refer` any functions
- - `ml`: move to let
+ - `ml`: [move to let](cljr-move-to-let)
  - `pc`: run project cleaner functions on the whole project
  - `pf`: promote function literal or fn, or fn to defn
  - `rf`: rename file, update ns-declaration, and then query-replace new ns in project.
