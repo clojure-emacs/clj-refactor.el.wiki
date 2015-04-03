@@ -7,7 +7,7 @@ Work in progress: One page per feature.
  - `cc`: [cycle surrounding collection type](cljr-cycle-coll)
  - `ci`: [cycle between `if` and `if-not`](cljr-cycle-if)
  - `cp`: [cycle privacy of `defn`s and `def`s](cljr-cycle-privacy)
- - `dk`: destructure keys
+ - `dk`: [destructure keys](cljr-destructure-keys)
  - `el`: expand let
  - `il`: introduce let
  - `mf`: move one or more forms to another namespace, `:refer` any functions
