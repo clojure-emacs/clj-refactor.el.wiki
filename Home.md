@@ -4,7 +4,7 @@ Work in progress: One page per feature.
  - `ai`: [add import to namespace declaration, then jump back](cljr-add-import-to-ns)
  - `ar`: [add require to namespace declaration, then jump back](cljr-add-require-to-ns) (see optional setup)
  - `au`: [add "use" to namespace declaration, then jump back](cljr-add-use-to-ns)
- - `cc`: cycle surrounding collection type
+ - `cc`: [cycle surrounding collection type](cljr-cycle-coll)
  - `ci`: cycle between `if` and `if-not`
  - `cp`: cycle privacy of `defn`s and `def`s
  - `dk`: destructure keys
