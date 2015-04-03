@@ -5,7 +5,7 @@ Work in progress: One page per feature.
  - `ar`: [add require to namespace declaration, then jump back](cljr-add-require-to-ns) (see optional setup)
  - `au`: [add "use" to namespace declaration, then jump back](cljr-add-use-to-ns)
  - `cc`: [cycle surrounding collection type](cljr-cycle-coll)
- - `ci`: cycle between `if` and `if-not`
+ - `ci`: [cycle between `if` and `if-not`](cljr-cycle-if)
  - `cp`: cycle privacy of `defn`s and `def`s
  - `dk`: destructure keys
  - `el`: expand let
