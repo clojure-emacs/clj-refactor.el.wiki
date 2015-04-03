@@ -3,7 +3,7 @@ Work in progress: One page per feature.
  - `ad`: [add declaration for current top-level form](cljr-add-declaration)
  - `ai`: [add import to namespace declaration, then jump back](cljr-add-import-to-ns)
  - `ar`: [add require to namespace declaration, then jump back](cljr-add-require-to-ns) (see optional setup)
- - `au`: add "use" (ie require refer all) to namespace declaration, then jump back
+ - `au`: [add "use" to namespace declaration, then jump back](cljr-add-use-to-ns)
  - `cc`: cycle surrounding collection type
  - `ci`: refactoring between `if` and `if-not`
  - `cp`: cycle privacy of `defn`s and `def`s
