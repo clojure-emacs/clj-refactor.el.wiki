@@ -6,7 +6,7 @@ Work in progress: One page per feature.
  - `au`: [add "use" to namespace declaration, then jump back](cljr-add-use-to-ns)
  - `cc`: [cycle surrounding collection type](cljr-cycle-coll)
  - `ci`: [cycle between `if` and `if-not`](cljr-cycle-if)
- - `cp`: cycle privacy of `defn`s and `def`s
+ - `cp`: [cycle privacy of `defn`s and `def`s](cljr-cycle-privacy)
  - `dk`: destructure keys
  - `el`: expand let
  - `il`: introduce let
