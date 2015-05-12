@@ -28,7 +28,7 @@ Work in progress: One page per feature.
  - `tl`: wrap in thread-last (->>) and fully thread
  - `ua`: fully unwind a threaded expression
  - `uw`: [unwind a threaded expression](cljr-unwind-thread)
- - `am`: add a missing libspec
+ - `am`: [add a missing libspec](cljr-add-missing-libspec)
  - `ap`: add a dependency to your project
  - `cn`: Perform various cleanups on the ns form
  - `ef`: Extract function
