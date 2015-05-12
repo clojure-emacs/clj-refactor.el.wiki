@@ -18,6 +18,7 @@ Work in progress: One page per feature.
  - `rl`: remove-let, inline all variables and remove the let form
  - `rr`: remove unused requires
  - `ru`: replace all `:use` in namespace with `:refer :all`
+ - `sc`: show the project's changelog to learn about recent changes
  - `sn`: sort :use, :require and :import in the ns form
  - `sp`: Sort all dependency vectors in project.clj
  - `sr`: stop referring (removes `:refer []` from current require, fixing references)
@@ -34,3 +35,8 @@ Work in progress: One page per feature.
  - `hd`: Hotload dependency
  - `rd`: Remove (debug) function invocations
  - `rs`: Rename symbol
+
+These functions are available, but used so rarely they're not given a keybinding default:
+
+- `cljr-reify-to-defercord` replace a call to reify with a call to a defrecord constructor.
+- `cljr-reload-configuration` Resubmit any configuration changes to the middleware.
