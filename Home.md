@@ -20,7 +20,7 @@ Work in progress: One page per feature.
  - `pf`: [promote function](cljr-promote-function) literal or fn, or fn to defn
  - `rf`: rename file or dir updating any affected files
  - `rl`: remove let, inline all variables and remove the let form
- - `rr`: remove unused requires
+ - `rr`: [remove unused requires](cljr-remove-unused-requires)
  - `ru`: replace all `:use` in namespace with `:refer :all`
  - `sc`: show the project's changelog to learn about recent changes
  - `sn`: sort :use, :require and :import in the ns form
