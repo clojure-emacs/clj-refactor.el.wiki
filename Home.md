@@ -14,7 +14,7 @@ Work in progress: One page per feature.
  - `fe`: [create function from example stub](cljr-create-fn-from-example)
  - `il`: [introduce let](cljr-introduce-let)
  - `is`: inline symbol
- - `mf`: [move one or more forms to another namespace, `:refer` any functions](cljr-move-form)
+ - `mf`: [move one or more forms](cljr-move-form) to another namespace, `:refer` any functions
  - `ml`: [move to let](cljr-move-to-let)
  - `pc`: run project cleaner functions on the whole project
  - `pf`: promote function literal or fn, or fn to defn
