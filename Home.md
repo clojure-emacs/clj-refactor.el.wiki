@@ -21,7 +21,7 @@ Work in progress: One page per feature.
  - `rf`: rename file or dir updating any affected files
  - `rl`: remove let, inline all variables and remove the let form
  - `rr`: [remove unused requires](cljr-remove-unused-requires)
- - `ru`: replace all `:use` in namespace with `:refer :all`
+ - `ru`: [Replace use statements](cljr-remove-use) with equivalent require statements.
  - `sc`: show the project's changelog to learn about recent changes
  - `sn`: sort :use, :require and :import in the ns form
  - `sp`: Sort all dependency vectors in project.clj
