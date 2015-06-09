@@ -17,7 +17,7 @@ Work in progress: One page per feature.
  - `mf`: [move one or more forms](cljr-move-form) to another namespace, `:refer` any functions
  - `ml`: [move to let](cljr-move-to-let)
  - `pc`: run project cleaner functions on the whole project
- - `pf`: promote function literal or fn, or fn to defn
+ - `pf`: [promote function](cljr-promote-function) literal or fn, or fn to defn
  - `rf`: rename file or dir updating any affected files
  - `rl`: remove let, inline all variables and remove the let form
  - `rr`: remove unused requires
