@@ -4,19 +4,22 @@ Work in progress: One page per feature.
  - `ai`: [add import to namespace declaration, then jump back](cljr-add-import-to-ns)
  - `ar`: [add require to namespace declaration, then jump back](cljr-add-require-to-ns) (see optional setup)
  - `au`: [add "use" to namespace declaration, then jump back](cljr-add-use-to-ns)
+ - `as`: Add interface stub(s)
  - `cc`: [cycle surrounding collection type](cljr-cycle-coll)
  - `ci`: [cycle between `if` and `if-not`](cljr-cycle-if)
  - `cp`: [cycle privacy of `defn`s and `def`s](cljr-cycle-privacy)
  - `dk`: [destructure keys](cljr-destructure-keys)
  - `el`: [expand let](cljr-expand-let)
  - `ef`: [extract function](cljr-extract-function)
+ - `fe`: [create function from example stub](cljr-create-fn-from-example)
  - `il`: [introduce let](cljr-introduce-let)
+ - `is`: inline symbol
  - `mf`: move one or more forms to another namespace, `:refer` any functions
  - `ml`: [move to let](cljr-move-to-let)
  - `pc`: run project cleaner functions on the whole project
  - `pf`: promote function literal or fn, or fn to defn
- - `rf`: rename file, update ns-declaration, and then query-replace new ns in project.
- - `rl`: remove-let, inline all variables and remove the let form
+ - `rf`: rename file or dir updating any affected files
+ - `rl`: remove let, inline all variables and remove the let form
  - `rr`: remove unused requires
  - `ru`: replace all `:use` in namespace with `:refer :all`
  - `sc`: show the project's changelog to learn about recent changes
