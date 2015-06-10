@@ -29,7 +29,7 @@ Work in progress: One page per feature.
  - `tf`: [wrap in thread-first (->)](cljr-thread-first-all)  and fully thread
  - `th`: [thread](cljr-thread) another expression
  - `tl`: [wrap in thread-last (->>)](cljr-thread-last-all) and fully thread
- - `ua`: fully unwind a threaded expression
+ - `ua`: fully [unwind](cljr-unwind-all) a threaded expression
  - `uw`: [unwind a threaded expression](cljr-unwind-thread)
  - `am`: [add a missing libspec](cljr-add-missing-libspec)
  - `ap`: add a dependency to your project
