@@ -33,7 +33,7 @@
  - `uw`: [unwind a threaded expression](cljr-unwind-thread)
  - `am`: [add a missing libspec](cljr-add-missing-libspec)
  - `ap`: [add a dependency](cljr-add-project-dependency) to your `project.clj` and hotload into the repl.
- - `cn`: Perform various cleanups on the ns form
+ - `cn`: [Clean namespace](cljr-clean-ns) form
  - `ef`: [Extract function](cljr-extract-function)
  - `fu`: [Find usages](cljr-find-usages)
  - `hd`: Hotload dependency
