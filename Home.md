@@ -4,7 +4,7 @@
  - `ai`: [add import to namespace declaration, then jump back](cljr-add-import-to-ns)
  - `ar`: [add require to namespace declaration, then jump back](cljr-add-require-to-ns) (see optional setup)
  - `au`: [add "use" to namespace declaration, then jump back](cljr-add-use-to-ns)
- - `as`: Add interface stub(s)
+ - `as`: [Add stub(s)](cljr-add-stubs) for the interface at point
  - `cc`: [cycle surrounding collection type](cljr-cycle-coll)
  - `ci`: [cycle between `if` and `if-not`](cljr-cycle-if)
  - `cp`: [cycle privacy of `defn`s and `def`s](cljr-cycle-privacy)
