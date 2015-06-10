@@ -46,6 +46,10 @@ These functions are available, but used so rarely they're not given a keybinding
 - `cljr-reload-configuration` Resubmit any configuration changes to the middleware.
 - `cljr-version` Display version information for clj-refactor and the refactor-nrepl middleware.
 
+# Customization
+
+To take a look at the available settings do: `M-x customize-group <RET> cljr <RET>`
+
 # Misc features
 
 ## Magic requires
@@ -69,7 +73,6 @@ You can turn this off with:
 
 or set it to `:prompt` if you want to confirm before it inserts.
 
-
 ## Automatic insertion of namespace declaration
 
 When you open a blank `.clj`-file, clj-refactor inserts the namespace declaration for you.
@@ -88,7 +91,13 @@ With clj-refactor enabled, any keybindings for `paredit-raise-sexp` is
 replaced by `cljr-raise-sexp` which does the same thing - except it
 also removes any `#` in front of function literals and sets.
 
+# More stuff to check out
 
-# Customization
+You might also like
 
-To take a look at the available settings do: `M-x customize-group <RET> cljr <RET>`
+- [align-cljlet](https://github.com/gstamp/align-cljlet) - which is an Emacs package for aligning let-like forms.
+- David Nolen has created some [clojure-snippets](https://github.com/swannodette/clojure-snippets)
+- Magnar Sveen made some [datomic-snippets](https://github.com/magnars/datomic-snippets)
+- Max Penet has also created some
+   [clojure-snippets](https://github.com/mpenet/clojure-snippets), early fork of
+   dnolens' with tons of additions and MELPA compatible
