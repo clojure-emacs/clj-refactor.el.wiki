@@ -25,7 +25,7 @@ Work in progress: One page per feature.
  - `sc`: [show the changelog](cljr-show-changelog), to learn about recent changes
  - `sn`: [sort the ns form](cljr-sort-ns). `:use`, `:require` and `:import` clauses are sorted.
  - `sp`: [sort project dependencies](cljr-sort-project-dependencies) found in `project.clj`
- - `sr`: stop referring (removes `:refer []` from current require, fixing references)
+ - `sr`: [stop referring](cljr-stop-referring) (removes `:refer [...]` from current require, fixing references)
  - `tf`: [wrap in thread-first (->)](cljr-thread-first-all)  and fully thread
  - `th`: [thread](cljr-thread) another expression
  - `tl`: [wrap in thread-last (->>)](cljr-thread-last-all) and fully thread
