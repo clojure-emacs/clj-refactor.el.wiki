@@ -34,7 +34,7 @@ Work in progress: One page per feature.
  - `am`: [add a missing libspec](cljr-add-missing-libspec)
  - `ap`: add a dependency to your project
  - `cn`: Perform various cleanups on the ns form
- - `ef`: Extract function
+ - `ef`: [Extract function](cljr-extract-function)
  - `fu`: Find usages
  - `hd`: Hotload dependency
  - `rd`: Remove (debug) function invocations

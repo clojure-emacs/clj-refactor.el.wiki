@@ -19,6 +19,7 @@ If we think we went to far we can place the cursor somewhere inside the thread f
 (->> (filter even? [1 2 3 4 5])
      (map square))
 ```
-There's also [clj-unwind-all](cljr-unwind-all) if we wanted to undo all the threading, instead of just one level.
 
 ![](https://raw.githubusercontent.com/clojure-emacs/clj-refactor.el/master/examples/unwind-thread.gif)
+
+There's also [clj-unwind-all](cljr-unwind-all) if we wanted to undo all the threading, instead of just one level.
