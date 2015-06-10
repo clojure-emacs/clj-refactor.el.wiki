@@ -36,7 +36,7 @@
  - `cn`: [Clean namespace](cljr-clean-ns) form
  - `ef`: [Extract function](cljr-extract-function)
  - `fu`: [Find usages](cljr-find-usages)
- - `hd`: Hotload dependency
+ - `hd`: [Hotload dependency](cljr-hotload-dependency)
  - `rd`: [Remove (debug)](cljr-remove-debug-fns) function invocations
  - `rs`: [Rename symbol](cljr-rename-symbol)
 
