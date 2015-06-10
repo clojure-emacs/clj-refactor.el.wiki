@@ -22,7 +22,7 @@ Work in progress: One page per feature.
  - `rl`: remove let, inline all variables and remove the let form
  - `rr`: [remove unused requires](cljr-remove-unused-requires)
  - `ru`: [Replace use statements](cljr-remove-use) with equivalent require statements.
- - `sc`: show the project's changelog to learn about recent changes
+ - `sc`: [show the changelog](cljr-show-changelog), to learn about recent changes
  - `sn`: sort :use, :require and :import in the ns form
  - `sp`: Sort all dependency vectors in project.clj
  - `sr`: stop referring (removes `:refer []` from current require, fixing references)
