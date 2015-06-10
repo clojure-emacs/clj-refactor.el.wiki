@@ -27,7 +27,7 @@ Work in progress: One page per feature.
  - `sp`: [sort project dependencies](cljr-sort-project-dependencies) found in `project.clj`
  - `sr`: stop referring (removes `:refer []` from current require, fixing references)
  - `tf`: [wrap in thread-first (->)](cljr-thread-first-all)  and fully thread
- - `th`: thread another expression
+ - `th`: [thread](cljr-thread) another expression
  - `tl`: wrap in thread-last (->>) and fully thread
  - `ua`: fully unwind a threaded expression
  - `uw`: [unwind a threaded expression](cljr-unwind-thread)
