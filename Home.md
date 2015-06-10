@@ -13,7 +13,7 @@
  - `ef`: [extract function](cljr-extract-function)
  - `fe`: [create function from example stub](cljr-create-fn-from-example)
  - `il`: [introduce let](cljr-introduce-let)
- - `is`: inline symbol
+ - `is`: [inline symbol](cljr-inline-symbol)
  - `mf`: [move one or more forms](cljr-move-form) to another namespace, `:refer` any functions
  - `ml`: [move to let](cljr-move-to-let)
  - `pc`: run [project clean functions](cljr-project-clean) on the whole project
