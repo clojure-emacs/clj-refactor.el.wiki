@@ -48,6 +48,28 @@ These functions are available, but used so rarely they're not given a keybinding
 
 # Misc features
 
+## Magic requires
+
+Common namespace shorthands are automatically required when you type
+them:
+
+For instance, typing `(io/)` adds `[clojure.java.io :as io]` to the requires.
+
+- `io` is `clojure.java.io`
+- `set` is `clojure.set`
+- `str` is `clojure.string`
+- `walk` is `clojure.walk`
+- `zip` is `clojure.zip`
+
+You can turn this off with:
+
+```el
+(setq cljr-magic-requires nil)
+```
+
+or set it to `:prompt` if you want to confirm before it inserts.
+
+
 ## Automatic insertion of namespace declaration
 
 When you open a blank `.clj`-file, clj-refactor inserts the namespace declaration for you.
