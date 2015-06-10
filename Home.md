@@ -32,7 +32,7 @@ Work in progress: One page per feature.
  - `ua`: [fully unwind](cljr-unwind-all) a threaded expression
  - `uw`: [unwind a threaded expression](cljr-unwind-thread)
  - `am`: [add a missing libspec](cljr-add-missing-libspec)
- - `ap`: add a dependency to your project
+ - `ap`: [add a dependency](cljr-add-project-dependency) to your `project.clj` and hotload into the repl.
  - `cn`: Perform various cleanups on the ns form
  - `ef`: [Extract function](cljr-extract-function)
  - `fu`: [Find usages](cljr-find-usages)
