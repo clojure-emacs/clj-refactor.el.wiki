@@ -28,7 +28,7 @@ Work in progress: One page per feature.
  - `sr`: stop referring (removes `:refer []` from current require, fixing references)
  - `tf`: [wrap in thread-first (->)](cljr-thread-first-all)  and fully thread
  - `th`: [thread](cljr-thread) another expression
- - `tl`: wrap in thread-last (->>) and fully thread
+ - `tl`: [wrap in thread-last (->>)](cljr-thread-last-all) and fully thread
  - `ua`: fully unwind a threaded expression
  - `uw`: [unwind a threaded expression](cljr-unwind-thread)
  - `am`: [add a missing libspec](cljr-add-missing-libspec)
