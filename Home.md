@@ -23,7 +23,7 @@ Work in progress: One page per feature.
  - `rr`: [remove unused requires](cljr-remove-unused-requires)
  - `ru`: [Replace use statements](cljr-remove-use) with equivalent require statements.
  - `sc`: [show the changelog](cljr-show-changelog), to learn about recent changes
- - `sn`: sort :use, :require and :import in the ns form
+ - `sn`: [sort the ns form](cljr-sort-ns). `:use`, `:require` and `:import` clauses are sorted.
  - `sp`: Sort all dependency vectors in project.clj
  - `sr`: stop referring (removes `:refer []` from current require, fixing references)
  - `tf`: wrap in thread-first (->) and fully thread
