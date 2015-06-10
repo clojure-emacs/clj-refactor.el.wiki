@@ -19,7 +19,7 @@
  - `pc`: run [project clean functions](cljr-project-clean) on the whole project
  - `pf`: [promote function](cljr-promote-function) literal or fn, or fn to defn
  - `rf`: [rename file or dir](cljr-rename-file-or-dir) updating any affected files
- - `rl`: remove let, inline all variables and remove the let form
+ - `rl`: [remove let](cljr-remove-let), inline all variables and remove the let form
  - `rr`: [remove unused requires](cljr-remove-unused-requires)
  - `ru`: [replace use statements](cljr-remove-use) with equivalent require statements.
  - `sc`: [show the changelog](cljr-show-changelog), to learn about recent changes
