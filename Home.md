@@ -38,7 +38,7 @@ Work in progress: One page per feature.
  - `fu`: [Find usages](cljr-find-usages)
  - `hd`: Hotload dependency
  - `rd`: Remove (debug) function invocations
- - `rs`: Rename symbol
+ - `rs`: [Rename symbol](cljr-rename-symbol)
 
 These functions are available, but used so rarely they're not given a keybinding default:
 
