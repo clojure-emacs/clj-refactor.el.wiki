@@ -2,25 +2,33 @@
 
  - `ad`: [add declaration for current top-level form](cljr-add-declaration)
  - `ai`: [add import to namespace declaration, then jump back](cljr-add-import-to-ns)
+ - `am`: [add a missing libspec](cljr-add-missing-libspec)
+ - `ap`: [add a dependency](cljr-add-project-dependency) to your `project.clj` and hotload into the repl.
  - `ar`: [add require to namespace declaration, then jump back](cljr-add-require-to-ns) (see optional setup)
- - `au`: [add "use" to namespace declaration, then jump back](cljr-add-use-to-ns)
  - `as`: [Add stub(s)](cljr-add-stubs) for the interface at point
+ - `au`: [add "use" to namespace declaration, then jump back](cljr-add-use-to-ns)
  - `cc`: [cycle surrounding collection type](cljr-cycle-coll)
  - `ci`: [cycle between `if` and `if-not`](cljr-cycle-if)
+ - `cn`: [Clean namespace](cljr-clean-ns) form
  - `cp`: [cycle privacy of `defn`s and `def`s](cljr-cycle-privacy)
  - `dk`: [destructure keys](cljr-destructure-keys)
- - `el`: [expand let](cljr-expand-let)
+ - `ef`: [Extract function](cljr-extract-function)
  - `ef`: [extract function](cljr-extract-function)
+ - `el`: [expand let](cljr-expand-let)
  - `fe`: [create function from example stub](cljr-create-fn-from-example)
+ - `fu`: [Find usages](cljr-find-usages)
+ - `hd`: [Hotload dependency](cljr-hotload-dependency)
  - `il`: [introduce let](cljr-introduce-let)
  - `is`: [inline symbol](cljr-inline-symbol)
  - `mf`: [move one or more forms](cljr-move-form) to another namespace, `:refer` any functions
  - `ml`: [move to let](cljr-move-to-let)
  - `pc`: run [project clean functions](cljr-project-clean) on the whole project
  - `pf`: [promote function](cljr-promote-function) literal or fn, or fn to defn
+ - `rd`: [Remove (debug)](cljr-remove-debug-fns) function invocations
  - `rf`: [rename file or dir](cljr-rename-file-or-dir) updating any affected files
  - `rl`: [remove let](cljr-remove-let), inline all variables and remove the let form
  - `rr`: [remove unused requires](cljr-remove-unused-requires)
+ - `rs`: [Rename symbol](cljr-rename-symbol)
  - `ru`: [replace use statements](cljr-remove-use) with equivalent require statements.
  - `sc`: [show the changelog](cljr-show-changelog), to learn about recent changes
  - `sn`: [sort the ns form](cljr-sort-ns). `:use`, `:require` and `:import` clauses are sorted.
@@ -31,14 +39,6 @@
  - `tl`: [wrap in thread-last (->>)](cljr-thread-last-all) and fully thread
  - `ua`: [fully unwind](cljr-unwind-all) a threaded expression
  - `uw`: [unwind a threaded expression](cljr-unwind-thread)
- - `am`: [add a missing libspec](cljr-add-missing-libspec)
- - `ap`: [add a dependency](cljr-add-project-dependency) to your `project.clj` and hotload into the repl.
- - `cn`: [Clean namespace](cljr-clean-ns) form
- - `ef`: [Extract function](cljr-extract-function)
- - `fu`: [Find usages](cljr-find-usages)
- - `hd`: [Hotload dependency](cljr-hotload-dependency)
- - `rd`: [Remove (debug)](cljr-remove-debug-fns) function invocations
- - `rs`: [Rename symbol](cljr-rename-symbol)
 
 These functions are available, but used so rarely they're not given a keybinding default:
 
