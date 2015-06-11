@@ -38,6 +38,7 @@
  - `tl`: [wrap in thread-last (->>)](cljr-thread-last-all) and fully thread
  - `ua`: [fully unwind](cljr-unwind-all) a threaded expression
  - `uw`: [unwind a threaded expression](cljr-unwind-thread)
+ - `?`: [describe refactoring](cljr-describe-refactoring)
 
 These functions are available, but used so rarely they're not given a keybinding default:
 
