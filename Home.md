@@ -45,7 +45,7 @@ These functions are available, but used so rarely they're not given a keybinding
 - `cljr-reify-to-defercord`\* replace a call to reify with a call to a defrecord constructor.
 - `cljr-reload-configuration`\* Resubmit any configuration changes to the middleware.
 - `cljr-version` Display version information for clj-refactor and the refactor-nrepl middleware.
-- `cljr-toggle-debug` When something isn't working as intended debug mode can be toggled to get some more information about what's going on.
+- `cljr-toggle-debug-mode` When something isn't working as intended debug mode can be toggled to get some more information about what's going on.
 
 \*: These functions require an active repl connection and our middleware.
 
