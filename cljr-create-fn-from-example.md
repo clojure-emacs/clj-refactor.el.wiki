@@ -11,7 +11,7 @@ When you have a function in mind that you eventually want to create you can just
 Then invoking create function stub from example `fe` will create the appropriate stub for you:
 
 ```clojure
-(defn- other-fn [some-param foo]
+(defn other-fn [some-param foo]
   )
 
 (defn my-lovely-fn [some-param]
@@ -22,7 +22,7 @@ Then invoking create function stub from example `fe` will create the appropriate
 In case your params for the new function are not symbols the feature will replace them with a generated param name:
 
 ```clojure
-(defn- other-fn [some-param arg1]
+(defn other-fn [some-param arg1]
   )
 
 (defn my-simple-fn [some-param]
