@@ -22,7 +22,7 @@
  - `mf`: [move one or more forms](cljr-move-form) to another namespace, `:refer` any functions
  - `ml`: [move to let](cljr-move-to-let)
  - `pc`: run [project clean functions](cljr-project-clean) on the whole project
- - `pf`: [promote function](cljr-promote-function) literal or fn, or fn to defn
+ - `pf`: [promote function](cljr-promote-function) literal to fn, or fn to defn
  - `rd`\*: [Remove (debug)](cljr-remove-debug-fns) function invocations
  - `rf`\*: [rename file or dir](cljr-rename-file-or-dir) updating any affected files
  - `rl`: [remove let](cljr-remove-let), inline all variables and remove the let form
