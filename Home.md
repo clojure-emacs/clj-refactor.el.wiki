@@ -37,6 +37,7 @@
  - `th`: [thread](cljr-thread) another expression
  - `tl`: [wrap in thread-last (->>)](cljr-thread-last-all) and fully thread
  - `ua`: [fully unwind](cljr-unwind-all) a threaded expression
+ - `up`: [update project dependencies](cljr-update-project-dependencies) (lein only)
  - `uw`: [unwind a threaded expression](cljr-unwind-thread)
  - `?`: [describe refactoring](cljr-describe-refactoring)
 
