@@ -12,6 +12,7 @@
  - `cn`\*: [Clean namespace](cljr-clean-ns) form
  - `cp`: [cycle privacy of `defn`s and `def`s](cljr-cycle-privacy)
  - `dk`: [destructure keys](cljr-destructure-keys)
+ - `ec`: [extract constant](cljr-extract-constant)
  - `ef`\*: [extract function](cljr-extract-function)
  - `el`: [expand let](cljr-expand-let)
  - `fe`: [create function from example stub](cljr-create-fn-from-example)
