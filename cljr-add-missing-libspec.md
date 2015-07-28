@@ -6,4 +6,4 @@ require or import the missing symbol.  If the symbol at point is unique on the c
 If the symbol at point is of the form `edn/read-string` the required
 namespace will be aliased to `edn`.
 
-![](https://raw.githubusercontent.com/clojure-emacs/clj-refactor.el/master/examples/add-libspec.gif)
+![](https://github.com/clojure-emacs/clj-refactor.el/blob/master/examples/add-missing-libspec.gif)
