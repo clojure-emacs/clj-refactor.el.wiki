@@ -73,14 +73,14 @@ profile found at `~/.lein/profiles.clj`:
 
 ```clojure
 :plugins [[refactor-nrepl "1.1.0"]
-          [cider-nrepl "0.10.0"]]
+          [cider-nrepl "0.9.1"]]
 ```
 
 If you want to run on the bleeding edge you can do:
 
 ```clojure
 :plugins [[refactor-nrepl "1.2.0-SNAPSHOT"] 
-          [cider-nrepl "0.10.0"]]
+          [cider-nrepl "0.10.0-SNAPSHOT"]]
 ```
 
 **WARNING** The analyzer needs to eval the code too in order to be able to build
