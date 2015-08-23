@@ -100,9 +100,10 @@ also removes any `#` in front of function literals and sets.
 
 You might also like
 
+- [cljr-helm](https://github.com/philjackson/cljr-helm) Helm wrapper for cljr.
 - [align-cljlet](https://github.com/gstamp/align-cljlet) - which is an Emacs package for aligning let-like forms.
-- David Nolen has created some [clojure-snippets](https://github.com/swannodette/clojure-snippets)
-- Magnar Sveen made some [datomic-snippets](https://github.com/magnars/datomic-snippets)
+- David Nolen has created some [clojure-snippets](https://github.com/swannodette/clojure-snippets).
+- Magnar Sveen made some [datomic-snippets](https://github.com/magnars/datomic-snippets).
 - Max Penet has also created some
    [clojure-snippets](https://github.com/mpenet/clojure-snippets), early fork of
-   dnolens' with tons of additions and MELPA compatible
+   dnolens' with tons of additions and availability on MELPA.
