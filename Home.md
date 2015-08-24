@@ -26,7 +26,7 @@
  - `pf`: [promote function](cljr-promote-function) literal to fn, or fn to defn
  - `rd`\*: [Remove (debug)](cljr-remove-debug-fns) function invocations
  - `rf`\*: [rename file or dir](cljr-rename-file-or-dir) updating any affected files
- - `rl`: [remove let](cljr-remove-let), inline all variables and remove the let form
+ - `rl`*: [remove let](cljr-remove-let), inline all variables and remove the let form
  - `rr`: [remove unused requires](cljr-remove-unused-requires)
  - `rs`\*: [rename symbol](cljr-rename-symbol)
  - `ru`: [replace use statements](cljr-remove-use) with equivalent require statements.
