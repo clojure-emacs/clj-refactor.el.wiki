@@ -1,4 +1,4 @@
-# `ec` Extract constant
+# `ed` Extract def
 
 Extract the form at point into a toplevel `def` at the beginning of the namespace.
 
