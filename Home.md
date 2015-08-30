@@ -71,7 +71,7 @@ For instance, typing `(io/)` adds `[clojure.java.io :as io]` to the requires.
 - `walk` is `clojure.walk`
 - `zip` is `clojure.zip`
 
-The namespaces in `cljr-magic-require-namespaces` act like seed values, but once you start writing your own aliases those will be used as candidates in addition to the see values.  Note that the seed values always take precedence, so if there's a hit there we don't consult the middleware for additional aliases.
+The namespaces in `cljr-magic-require-namespaces` act like seed values, but once you start writing your own aliases those will be used as candidates in addition to the seed values.  Note that the seed values always take precedence, so if there's a hit there we don't consult the middleware for additional aliases.
 
 You can turn this off with:
 
