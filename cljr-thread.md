@@ -1,4 +1,4 @@
-# `tf` Thread
+# `th` Thread
 
 Thread another form into the surrounding thread.  All `->>` and `->` variants are supported.
 
