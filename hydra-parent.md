@@ -1,0 +1,1 @@
+![hidra parent menu](https://raw.githubusercontent.com/clojure-emacs/clj-refactor.el/master/examples/cljr-hydras.gif)
