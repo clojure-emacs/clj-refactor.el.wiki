@@ -42,6 +42,12 @@
  - `up`: [update project dependencies](cljr-update-project-dependencies) (lein only)
  - `uw`: [unwind a threaded expression](cljr-unwind-thread)
  - `?`: [describe refactoring](cljr-describe-refactoring)
+ - `hh`: [parent menu for hydra menus](hydra-parent)
+ - `hn`: [hydra menu namespace related refactorings](hydra-ns)
+ - `hc`: [hydra menu for code refactorings](hydra-code)
+ - `hp`: [hydra menu for project related refactorings](hydra-project)
+ - `ht`: [hydra menu for top level form refactorings](hydra-top-level)
+ - `hs`: [hydra menu for feautres related to clj-refactor itself](hydra-self)
 
 These functions are available, but used so rarely they're not given a keybinding default:
 
