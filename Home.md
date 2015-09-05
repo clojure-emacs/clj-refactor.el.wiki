@@ -47,7 +47,7 @@
  - `hc`: [hydra menu for code refactorings](hydra-code)
  - `hp`: [hydra menu for project related refactorings](hydra-project)
  - `ht`: [hydra menu for top level form refactorings](hydra-top-level)
- - `hs`: [hydra menu for feautres related to clj-refactor itself](hydra-self)
+ - `hs`: [hydra menu for features related to clj-refactor itself](hydra-self)
 
 These functions are available, but used so rarely they're not given a keybinding default:
 
