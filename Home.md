@@ -49,7 +49,7 @@
  - `ht`: [hydra menu for top level form refactorings](hydra-top-level)
  - `hs`: [hydra menu for features related to clj-refactor itself](hydra-self)
 
-A cheatsheat is available [here](http://www.cheatography.com/bilus/cheat-sheets/clj-refactor/).
+A cheatsheat is available [here](http://www.cheatography.com/bilus/cheat-sheets/clj-refactor/) ([pdf](http://www.cheatography.com/bilus/cheat-sheets/clj-refactor/pdf/)).
 
 These functions are available, but used so rarely they're not given a keybinding default:
 
