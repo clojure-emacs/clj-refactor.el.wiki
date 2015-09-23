@@ -49,6 +49,8 @@
  - `ht`: [hydra menu for top level form refactorings](hydra-top-level)
  - `hs`: [hydra menu for features related to clj-refactor itself](hydra-self)
 
+A cheatsheat is available [here](http://www.cheatography.com/bilus/cheat-sheets/clj-refactor/).
+
 These functions are available, but used so rarely they're not given a keybinding default:
 
 - `cljr-reify-to-defrecord`\* replace a call to reify with a call to a defrecord constructor.
