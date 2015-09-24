@@ -49,6 +49,8 @@
  - `ht`: [hydra menu for top level form refactorings](hydra-top-level)
  - `hs`: [hydra menu for features related to clj-refactor itself](hydra-self)
 
+\*: These functions require an active repl connection and our middleware.
+
 A cheatsheat is available [here](http://www.cheatography.com/bilus/cheat-sheets/clj-refactor/) ([pdf version](http://www.cheatography.com/bilus/cheat-sheets/clj-refactor/pdf/)).
 
 These functions are available, but used so rarely they're not given a keybinding default:
@@ -56,8 +58,6 @@ These functions are available, but used so rarely they're not given a keybinding
 - `cljr-reify-to-defrecord`\* replace a call to reify with a call to a defrecord constructor.
 - `cljr-version` Display version information for clj-refactor and the refactor-nrepl middleware.
 - `cljr-toggle-debug-mode` When something isn't working as intended debug mode can be toggled to get some more information about what's going on.
-
-\*: These functions require an active repl connection and our middleware.
 
 # Customization
 
