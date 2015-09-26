@@ -42,7 +42,7 @@
  - `up`: [update project dependencies](cljr-update-project-dependencies) (lein only)
  - `uw`: [unwind a threaded expression](cljr-unwind-thread)
  - `?`: [describe refactoring](cljr-describe-refactoring)
- - `hh`: [parent menu for hydra menus](hydra-parent)
+ - `hh`: [parent menu for hydra menus](Hydra)
  - `hn`: [hydra menu namespace related refactorings](hydra-ns)
  - `hc`: [hydra menu for code refactorings](hydra-code)
  - `hp`: [hydra menu for project related refactorings](hydra-project)
