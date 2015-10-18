@@ -1,6 +1,6 @@
 # `fe` Create function from example
 
-When you have a function in mind that you eventually want to create you can just type out its signiture as it is used, for example:
+When you have a function in mind that you eventually want to create you can just type out its signature as it is used, for example:
 
 ```clojure
 (defn my-lovely-fn [some-param]
