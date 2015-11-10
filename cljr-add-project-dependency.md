@@ -1,7 +1,7 @@
 # `ap` Add project dependency
 
 Easily add new project dependencies. Completing read among artifacts
-from clojars, and a selection from maven central, following by a
+from clojars, and a selection from maven central, followed by a
 completing read of available versions, insertion into `project.clj` and hotloading into the repl.
 
 When this function is called with a prefix the artifact cache is invalidated and updated. This happens synchronously.
