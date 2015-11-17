@@ -25,7 +25,6 @@
  - `ml`: [move to let](cljr-move-to-let)
  - `pc`: run [project clean functions](cljr-project-clean) on the whole project
  - `pf`: [promote function](cljr-promote-function) literal to fn, or fn to defn
- - `rd`\*: [Remove (debug)](cljr-remove-debug-fns) function invocations
  - `rf`\*: [rename file or dir](cljr-rename-file-or-dir) updating any affected files
  - `rl`*: [remove let](cljr-remove-let), inline all variables and remove the let form
  - `rr`: [remove unused requires](cljr-remove-unused-requires)
