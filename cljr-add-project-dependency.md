@@ -6,7 +6,7 @@ completing read of available versions, insertion into `project.clj` and hotloadi
 
 When this function is called with a prefix the artifact cache is invalidated and updated. This happens synchronously.
 
-The variable `cljr--hotload-dependencies` defaults to `true` and
+The variable `cljr-hotload-dependencies` defaults to `true` and
 determines if new dependencies should be hotloaded or not.
 
 ![](https://raw.githubusercontent.com/clojure-emacs/clj-refactor.el/master/examples/add-project-dependency.gif)
