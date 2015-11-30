@@ -2,19 +2,18 @@
 
 The easiest way to get going is to use emacs' own package manager to install clj-refactor.
 
-It's available on [marmalade](http://marmalade-repo.org/) and
-[melpa](http://melpa.org/):
+It's available on [melpa](http://melpa.org/) and [melpa-stable](http://stable.melpa.org/):
 
     M-x package-install clj-refactor
 
-Melpa will get you a snapshot of the cutting edge, which you should probably combine with a snapshot release of the middleware, and marmalade a stable release.
+Melpa will get you a snapshot of the cutting edge, which you should probably combine with a snapshot release of the middleware, and melpa-stable a stable release.
 
 If you haven't configured these package archives yet, you can do:
 
 ```el
 (add-to-list 'package-archives '("melpa" . "http://melpa.org/packages/"))
 ;; or
-(add-to-list 'package-archives '("marmalade" . "http://marmalade-repo.org/packages/"))
+(add-to-list 'package-archives '("melpa-stable" . "http://stable.melpa.org/packages/"))
 
 ```
 
@@ -79,7 +78,7 @@ profile found at `~/.lein/profiles.clj`:
 If you want to run on the bleeding edge you can do:
 
 ```clojure
-:plugins [[refactor-nrepl "1.2.0-SNAPSHOT"] 
+:plugins [[refactor-nrepl "2.0.0-SNAPSHOT"] 
           [cider-nrepl "0.10.0-SNAPSHOT"]]
 ```
 
