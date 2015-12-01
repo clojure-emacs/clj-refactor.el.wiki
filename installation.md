@@ -39,8 +39,10 @@ Here's how:
 
 ```el
 (cljr-add-keybindings-with-prefix "C-c C-m")
-;; eg. rename files with `C-c C-m rf`.
+;; e.g. rename files with `C-c C-m rf`.
 ```
+
+The prefix <kbd>C-c C-m</kbd> is fast and easy on the hands, but it clobbers the binding for `cider-macroexpand-1`, so you might want to pick something else.
 
 If you would rather have a modifier key, instead of a prefix, do:
 
