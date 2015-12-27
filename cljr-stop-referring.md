@@ -4,4 +4,4 @@ Remove the `:refer` clause from the dependency vector at point, replacing any oc
 
 ## Or a locally defined symbol
 
-![](https://raw.githubusercontent.com/clojure-emacs/clj-refactor.el/master/examples/sto-referring.gif)
+![](https://raw.githubusercontent.com/clojure-emacs/clj-refactor.el/master/examples/stop-referring.gif)
