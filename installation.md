@@ -73,15 +73,15 @@ Add the following, either in your project's `project.clj` or in the `:user`
 profile found at `~/.lein/profiles.clj`:
 
 ```clojure
-:plugins [[refactor-nrepl "1.1.0"]
-          [cider-nrepl "0.9.1"]]
+:plugins [[refactor-nrepl "2.0.0"]
+          [cider-nrepl "0.10.2"]]
 ```
 
 If you want to run on the bleeding edge you can do:
 
 ```clojure
-:plugins [[refactor-nrepl "2.0.0-SNAPSHOT"] 
-          [cider-nrepl "0.10.0-SNAPSHOT"]]
+:plugins [[refactor-nrepl "2.2.0-SNAPSHOT"] 
+          [cider-nrepl "0.11.0-SNAPSHOT"]]
 ```
 
 **WARNING** The analyzer needs to eval the code too in order to be able to build
