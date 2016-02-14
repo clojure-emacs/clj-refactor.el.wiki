@@ -69,6 +69,14 @@ interfere with either.**
 For some of the more advanced refactorings we've written an [nrepl](https://github.com/clojure/tools.nrepl) middleware called
 [refactor-nrepl](https://github.com/clojure-emacs/refactor-nrepl).
 
+From version *2.2.0* onwards if `cider-jack-in` is used it is injected automatically.
+
+**profiles.clj or profile.boot don't need to be modified anymore for the above usecase!**
+
+On the other hand if a standalone REPL or an embedded nREPL server is used you will need to manually add this dependency (see below).
+
+**You also still need to do this if you are using the current latest stable release 2.0.0!**
+
 Add the following, either in your project's `project.clj` or in the `:user`
 profile found at `~/.lein/profiles.clj`:
 
