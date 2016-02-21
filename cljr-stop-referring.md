@@ -4,6 +4,6 @@ Remove the `:refer` clause from the dependency vector at point, replacing any oc
 
 ![](https://raw.githubusercontent.com/clojure-emacs/clj-refactor.el/master/examples/stop-referring.gif)
 
-Stop referring supports replacing `:refer :all` with an alias:
+## Support for replacing `:refer :all` with an alias:
 
 ![](https://raw.githubusercontent.com/clojure-emacs/clj-refactor.el/master/examples/cljr-sr-refer-all.gif)
