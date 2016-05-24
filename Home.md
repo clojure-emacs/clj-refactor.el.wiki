@@ -31,12 +31,12 @@
  - `sc`: [show the changelog](cljr-show-changelog), to learn about recent changes
  - `sp`: [sort project dependencies](cljr-sort-project-dependencies) found in `project.clj`
  - `sr`: [stop referring](cljr-stop-referring) (removes `:refer [...]` from current require, fixing references)
- - `tf`: [wrap in thread-first (->)](cljr-thread-first-all)  and fully thread
- - `th`: [thread](cljr-thread) another expression
- - `tl`: [wrap in thread-last (->>)](cljr-thread-last-all) and fully thread
- - `ua`: [fully unwind](cljr-unwind-all) a threaded expression
+ - `tf`\*\*: [wrap in thread-first (->)](cljr-thread-first-all)  and fully thread
+ - `th`\*\*: [thread](cljr-thread) another expression
+ - `tl`\*\*: [wrap in thread-last (->>)](cljr-thread-last-all) and fully thread
+ - `ua`\*\*: [fully unwind](cljr-unwind-all) a threaded expression
  - `up`: [update project dependencies](cljr-update-project-dependencies) (lein only)
- - `uw`: [unwind a threaded expression](cljr-unwind-thread)
+ - `uw`\*\*: [unwind a threaded expression](cljr-unwind-thread)
  - `?`: [describe refactoring](cljr-describe-refactoring)
  - `hh`: [parent menu for hydra menus](Hydra)
  - `hn`: [hydra menu namespace related refactorings](hydra-ns)
@@ -46,6 +46,8 @@
  - `hs`: [hydra menu for features related to clj-refactor itself](hydra-self)
 
 \*: These functions require an active repl connection and our middleware.
+
+\*\*: These functions got moved to Clojure mode but aliased here with the usual memnonics.
 
 A cheatsheat is available [here](http://www.cheatography.com/bilus/cheat-sheets/clj-refactor/) ([pdf version](http://www.cheatography.com/bilus/cheat-sheets/clj-refactor/pdf/)).
 
