@@ -8,6 +8,7 @@
  - `as`\*: [Add stub(s)](cljr-add-stubs) for the interface at point
  - `au`: [add "use" to namespace declaration, then jump back](cljr-add-use-to-ns)
  - `cc`\*\*\*: ~~[cycle surrounding collection type](cljr-cycle-coll)~~
+ - [convert to collection type](clojure-convert-to-collection-type)
  - `ci`\*\*: [cycle between `if` and `if-not`](cljr-cycle-if)
  - `cn`\*: [Clean namespace](cljr-clean-ns) form
  - `cp`\*\*: [cycle privacy of `defn`s and `def`s](cljr-cycle-privacy)
