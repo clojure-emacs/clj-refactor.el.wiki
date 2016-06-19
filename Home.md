@@ -7,10 +7,10 @@
  - `ar`: [add require to namespace declaration, then jump back](cljr-add-require-to-ns) (see optional setup)
  - `as`\*: [Add stub(s)](cljr-add-stubs) for the interface at point
  - `au`: [add "use" to namespace declaration, then jump back](cljr-add-use-to-ns)
- - `cc`: [cycle surrounding collection type](cljr-cycle-coll)
- - `ci`: [cycle between `if` and `if-not`](cljr-cycle-if)
+ - `cc`\*\*\*: ~~[cycle surrounding collection type](cljr-cycle-coll)~~
+ - `ci`\*\*: [cycle between `if` and `if-not`](cljr-cycle-if)
  - `cn`\*: [Clean namespace](cljr-clean-ns) form
- - `cp`: [cycle privacy of `defn`s and `def`s](cljr-cycle-privacy)
+ - `cp`\*\*: [cycle privacy of `defn`s and `def`s](cljr-cycle-privacy)
  - `dk`: [destructure keys](cljr-destructure-keys)
  - `ec`: [extract constant](cljr-extract-constant)
  - `ed`: [extract def](cljr-extract-def)
@@ -48,6 +48,8 @@
 \*: These functions require an active repl connection and our middleware.
 
 \*\*: These functions got moved to Clojure mode but aliased here with the usual memnonics.
+
+\*\*\*: These functions got removed as an improved version was added to Clojure mode.
 
 A cheatsheat is available [here](http://www.cheatography.com/bilus/cheat-sheets/clj-refactor/) ([pdf version](http://www.cheatography.com/bilus/cheat-sheets/clj-refactor/pdf/)).
 
