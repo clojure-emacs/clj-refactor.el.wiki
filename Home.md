@@ -112,8 +112,6 @@ also removes any `#` in front of function literals and sets.
 You might also like
 
 - [cljr-helm](https://github.com/philjackson/cljr-helm) Helm wrapper for cljr.
-- David Nolen has created some [clojure-snippets](https://github.com/swannodette/clojure-snippets).
+- Max Penet maintains
+   [clojure-snippets](https://github.com/mpenet/clojure-snippets).
 - Magnar Sveen made some [datomic-snippets](https://github.com/magnars/datomic-snippets).
-- Max Penet has also created some
-   [clojure-snippets](https://github.com/mpenet/clojure-snippets), early fork of
-   dnolens' with tons of additions and availability on MELPA.
