@@ -98,7 +98,7 @@ It will also add the relevant `:use` clauses in test files, normally using `cloj
 Prefer to insert your own ns-declarations? Then:
 
 ```el
-(setq clj-add-ns-to-blank-clj-files nil)
+(setq cljr-add-ns-to-blank-clj-files nil)
 ```
 
 ## Tweaks to paredit
