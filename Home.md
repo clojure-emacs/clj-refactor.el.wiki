@@ -115,3 +115,4 @@ You might also like
 - Max Penet maintains
    [clojure-snippets](https://github.com/mpenet/clojure-snippets).
 - Magnar Sveen made some [datomic-snippets](https://github.com/magnars/datomic-snippets).
+- [Discover CLJ Refactor](https://github.com/maio/discover-clj-refactor.el)
