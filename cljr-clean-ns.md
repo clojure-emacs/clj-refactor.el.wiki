@@ -15,4 +15,7 @@ Note that we have to build an AST in order to do this, so if the current file is
 
 The prefix rewriting can be turned off by tweaking `cljr-favor-prefix-notation`.
 
+Insertion of newline after the `:require` keyword can controlled via `cljr-insert-newline-after-require`.
+
+
 ![](https://raw.githubusercontent.com/clojure-emacs/clj-refactor.el/master/examples/clean-ns.gif)
