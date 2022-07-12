@@ -89,6 +89,17 @@ You can turn this off with:
 
 or set it to `:prompt` if you want to confirm before it inserts.
 
+(after #525 is merged)
+
+Optionally, recommendations for magic requires can include language context annotations indicating if they are from clj or cljs sources. 
+
+This can be enabled with
+```elisp
+(setq cljr-magic-require-prompts-includes-context t)
+```
+
+Enabling this feature will ensure `cljr-slash` will prompt at most once to add a require. Without this feature, using `cljr-slash` in a cljc file will prompt first for the language context and then again for which libspec to add to the namespace.
+
 ## Automatic insertion of namespace declaration
 
 When you open a blank `.clj`-file, clj-refactor inserts the namespace declaration for you.
