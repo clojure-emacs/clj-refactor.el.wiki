@@ -89,13 +89,13 @@ You can turn this off with:
 
 or set it to `:prompt` if you want to confirm before it inserts.
 
-(after #525 is merged)
+(after #532 is merged)
 
-Optionally, recommendations for magic requires can include language context annotations indicating if they are from clj or cljs sources. 
+Optionally, recommendations for magic libspec requires from an alias can be guided by language context of the file or the current reader conditional language using the new `suggest-libspec` middleware op.
 
 This can be enabled with
 ```elisp
-(setq cljr-magic-require-prompts-includes-context t)
+(setq cljr-slash-uses-suggest-libspec t)
 ```
 
 Enabling this feature will ensure `cljr-slash` will prompt at most once to add a require. Without this feature, using `cljr-slash` in a cljc file will prompt first for the language context and then again for which libspec to add to the namespace.
