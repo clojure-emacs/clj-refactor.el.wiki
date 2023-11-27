@@ -89,16 +89,9 @@ You can turn this off with:
 
 or set it to `:prompt` if you want to confirm before it inserts.
 
-(after #532 is merged)
+This feature uses the `suggest-libspec` middleware op, which provide completion candidates for unknown aliases in a namespace by suggesting existing aliases from the project codebase. The suggestions are aware of both the language context of the file (clj,cljs,cljc), as well as any language context specified by a surrounding reader conditional. The suggestions are augmented with the the `cljr-magic-require-namespaces` mapping above.
 
-Optionally, recommendations for magic libspec requires from an alias can be guided by language context of the file or the current reader conditional language using the new `suggest-libspec` middleware op.
-
-This can be enabled with
-```elisp
-(setq cljr-slash-uses-suggest-libspec t)
-```
-
-Enabling this feature will ensure `cljr-slash` will prompt at most once to add a require. Without this feature, using `cljr-slash` in a cljc file will prompt first for the language context and then again for which libspec to add to the namespace.
+Previously this feature was provided by the `namespace-aliases` middleware, which is not aware of language contexts, and prompted for language context if the current file is cljs or cljc before presenting candidate alias resolutions. To revert to the older behavior disable the `cljr-slash-uses-suggest-libspec` flag. At some point this flag will be deprecated so `suggest-libspec` is the only option, so please report any issues with the new libspec completion mechanism.
 
 ## Automatic insertion of namespace declaration
 
