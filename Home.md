@@ -79,13 +79,11 @@ For instance, typing `(io/)` adds `[clojure.java.io :as io]` to the requires.
 - `walk` is `clojure.walk`
 - `zip` is `clojure.zip`
 
-This behavior is provided by `cljr-slash` using the `suggest-libspec` middleware op, which provide completion candidates for unknown aliases in a namespace by suggesting existing aliases from the project codebase. The suggestions are aware of both the language context of the file (clj,cljs,cljc), as well as any language context specified by a surrounding reader conditional. The suggestions are augmented with user mappings from the `cljr-magic-require-namespaces` described below.
+This behavior is provided by `cljr-slash` using the `suggest-libspecs` nREPL middleware op, which provides completion candidates for unknown aliases in a namespace by suggesting existing aliases from the project codebase. The suggestions are aware of both the language context of the file (clj,cljs,cljc), as well as any language context specified by a surrounding reader conditional. The suggestions are augmented with user mappings from the `cljr-magic-require-namespaces` described below.
 
-Previously this feature was provided by the `namespace-aliases` middleware, which is not aware of language contexts, and prompted for language context if the current file is cljs or cljc before presenting candidate alias resolutions. To revert to the older behavior disable the `cljr-slash-uses-suggest-libspec` flag. At some point this flag will be deprecated so `suggest-libspec` is the only option, so please report any issues with the new libspec completion mechanism.
+The namespaces in `cljr-magic-require-namespaces` act like seed values, but once you start writing your own aliases those will be used as candidates in addition to the seed values.  Note that since the result of looking up an alias in the project itself is considered to be more current, `cljr-magic-require-namespaces` is not consulted if the alias lookup in the project provides a hit.
 
-The namespaces in `cljr-magic-require-namespaces` act like seed values, but once you start writing your own aliases those will be used as candidates in addition to the seed values.  Note that since the result of looking up an alias in the project itself is considered to be more current, `cljr-magic-require-namespaces` is never consulted if the alias lookup in the project provides a hit.
-
-You can turn this off with:
+You can turn magic requires off with:
 
 ```el
 (setq cljr-magic-requires nil)
